@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# TODO: đổi tên miền cho đúng với website thật
+Sitemap: https://www.aura-interior.vn/sitemap.xml
